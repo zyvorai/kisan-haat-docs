@@ -1,5 +1,7 @@
 <img src="docs/assets/hero.svg" width="100%" alt="Kisan Haat: Farmer surplus marketplace.">
 
+**Surplus vegetables find a buyer nearby instead of going to waste.**
+
 # Kisan Haat
 
 Farmer surplus marketplace. When harvest outruns the mandi, **kisans list leftover vegetables**, nearby buyers reserve, and everyone settles **cash on delivery (COD) only**.
@@ -26,6 +28,16 @@ It is for small farmers with more harvest than the mandi will take, and for buye
 | Mobile app | Expo, Hindi, Bhojpuri, English and more, offline-first | [Mobile](mobile.md) |
 | Operator desk | Moderation UI for staff | [Admin](admin.md) |
 | Website | Static site with browsing | [Web](web.md) |
+
+## How it fits together
+
+```mermaid
+flowchart LR
+  M([Mobile app<br/>Expo]) --> API[API<br/>Fastify]
+  W([Website]) --> API
+  O([Operator desk]) --> API
+  API --> DB[(PostgreSQL)]
+```
 
 ## Running it
 
