@@ -1,3 +1,5 @@
+<img src="docs/assets/hero.svg" width="100%" alt="Kisan Haat: Farmer surplus marketplace.">
+
 # Kisan Haat
 
 Farmer surplus marketplace. When harvest outruns the mandi, **kisans list leftover vegetables**, nearby buyers reserve, and everyone settles **cash on delivery (COD) only**.
