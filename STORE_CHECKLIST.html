@@ -27,11 +27,11 @@ blockquote{border-left:3px solid var(--accent);margin:1rem 0;padding:.25rem 0 .2
 <h2 id="before-first-build">Before first build</h2>
 <ol>
 <li>Install EAS CLI: <code>npm i -g eas-cli</code></li>
-<li>From <code>mobile/</code>: <code>eas login</code> then <code>eas init</code> — paste the new <code>projectId</code> into <a href="app.json">app.json</a> <code>extra.eas.projectId</code>
+<li>From <code>mobile/</code>: <code>eas login</code> then <code>eas init</code> — paste the new <code>projectId</code> into <code>app.json</code> <code>extra.eas.projectId</code>
    - Or set GitHub Actions secret <code>EXPO_TOKEN</code> (Expo → Access Token) and run workflow <strong>EAS Build</strong>; <code>project:init</code> will link and you can copy <code>projectId</code> from the Expo dashboard into <code>app.json</code>
    - Blocked until Expo login / <code>EXPO_TOKEN</code> exists (CLI reports “Not logged in”)</li>
 <li>Confirm Apple Developer + Google Play Console accounts</li>
-<li>Replace <code>submit.production.ios.ascAppId</code> in <a href="eas.json">eas.json</a></li>
+<li>Replace <code>submit.production.ios.ascAppId</code> in <code>eas.json</code></li>
 <li>Add Play service account JSON as <code>google-service-account.json</code> (do not commit secrets)</li>
 </ol>
 <h2 id="build">Build</h2>

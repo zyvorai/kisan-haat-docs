@@ -11,7 +11,7 @@ npm run dev
 npm test
 ```
 
-Production compose: see root [`DEPLOY.md`](../DEPLOY.md). Live: `https://kishanhatt.zyvor.dev/api`.
+Production compose: see root [`DEPLOY.md`](DEPLOY.md). Live: `https://kishanhatt.zyvor.dev/api`.
 
 ### SMS OTP (India)
 

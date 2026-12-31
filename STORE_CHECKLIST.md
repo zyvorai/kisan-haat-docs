@@ -3,11 +3,11 @@
 ## Before first build
 
 1. Install EAS CLI: `npm i -g eas-cli`
-2. From `mobile/`: `eas login` then `eas init` — paste the new `projectId` into [app.json](app.json) `extra.eas.projectId`
+2. From `mobile/`: `eas login` then `eas init` — paste the new `projectId` into `app.json` `extra.eas.projectId`
    - Or set GitHub Actions secret `EXPO_TOKEN` (Expo → Access Token) and run workflow **EAS Build**; `project:init` will link and you can copy `projectId` from the Expo dashboard into `app.json`
    - Blocked until Expo login / `EXPO_TOKEN` exists (CLI reports “Not logged in”)
 3. Confirm Apple Developer + Google Play Console accounts
-4. Replace `submit.production.ios.ascAppId` in [eas.json](eas.json)
+4. Replace `submit.production.ios.ascAppId` in `eas.json`
 5. Add Play service account JSON as `google-service-account.json` (do not commit secrets)
 
 ## Build

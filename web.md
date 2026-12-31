@@ -39,6 +39,8 @@ Legacy: `window.HATIA_API` if `KISAN_HAAT_API` is unset.
 
 ## Docker
 
+The published image at this name is private. The build below needs the private source.
+
 ```bash
 docker build -t ghcr.io/zyvorai/kisan-haat-web:latest .
 docker run --rm -p 8080:80 ghcr.io/zyvorai/kisan-haat-web:latest

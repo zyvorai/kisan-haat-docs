@@ -112,7 +112,7 @@ npx eas build --platform all --profile production
 <hr />
 <h2 id="3-k3s">3. k3s</h2>
 <p>See <code>deploy/k3s/README.md</code>. Apply secrets from <code>secret.example.yaml</code>, then kustomization. API probes use <code>/ready</code> and <code>/health</code>; memory limit is 1536 Mi for vision.</p>
-<p>Images:</p>
+<p>Images (private: pulling them needs registry access from Zyvor; write to sales@zyvor.dev):</p>
 <ul>
 <li><code>ghcr.io/zyvorai/kisan-haat-api:latest</code></li>
 <li><code>ghcr.io/zyvorai/kisan-haat-web:latest</code></li>
