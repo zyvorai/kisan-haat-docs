@@ -102,7 +102,7 @@ Submit credentials go in `eas.json → submit.production` (App Store Connect id 
 
 See `deploy/k3s/README.md`. Apply secrets from `secret.example.yaml`, then kustomization. API probes use `/ready` and `/health`; memory limit is 1536 Mi for vision.
 
-Images:
+Images (private: pulling them needs registry access from Zyvor; write to sales@zyvor.dev):
 
 - `ghcr.io/zyvorai/kisan-haat-api:latest`
 - `ghcr.io/zyvorai/kisan-haat-web:latest`
